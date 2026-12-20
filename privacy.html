@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Clear Mail</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><img src="icon.svg" alt=""><h1>Privacy policy</h1></header>
+  <p class="lead">Clear Mail collects nothing. It has no servers, no accounts with us, no analytics, no crash reporting and no advertising.</p>
+  <p>Last updated: 20 December 2026.</p>
+
+  <h2>Where your data goes</h2>
+  <ul>
+    <li><b>Your mail provider only.</b> Clear Mail connects straight from your device to the servers of the accounts you add (for example Gmail, Outlook.com, your company's server or your hosting provider) over encrypted connections, to download and send your mail, calendar, contacts and tasks.</li>
+    <li><b>Your device.</b> Messages, calendars, contacts, settings and the search index are kept on your device in an encrypted store (AES-256). Passwords and sign-in tokens are kept in the system's secure storage (Windows Credential Manager, macOS / iOS Keychain, Android Keystore, Linux Secret Service).</li>
+    <li><b>Nobody else.</b> Clear Mail does not send your data to the Clear Mail project or to anyone else.</li>
+  </ul>
+
+  <h2>When Clear Mail contacts other servers</h2>
+  <table>
+    <tr><th>What</th><th>Server</th><th>When</th></tr>
+    <tr><td>Finding your account settings</td><td>Your own mail domain (autoconfig files, DNS records)</td><td>When you add an account</td></tr>
+    <tr><td>Google or Microsoft sign-in</td><td>accounts.google.com / login.microsoftonline.com</td><td>When you choose to sign in with them</td></tr>
+    <tr><td>Certificate revocation checks (S/MIME)</td><td>The certificate authority named in the certificate</td><td>When you open a signed or encrypted message; can be turned off</td></tr>
+    <tr><td>Checking for updates (desktop)</td><td>github.com (the project's release page) or an address your administrator sets</td><td>Once a day; can be turned off</td></tr>
+    <tr><td>Video meeting links</td><td>The service named in the invitation (for example Jitsi Meet)</td><td>Only when you add or open such a link</td></tr>
+    <tr><td>Writing assistant</td><td>The AI service whose key you enter yourself</td><td>Only if you turn it on and enter your own key</td></tr>
+  </table>
+
+  <h2>Google user data</h2>
+  <p>When you sign in with Google, Clear Mail asks for access to Gmail (read, compose, send and delete mail; mail filters), Google Calendar and Google Contacts. This access is used only to show and manage your own mail, calendar, contacts and filters inside the app on your device. The data is not transferred to anyone, not used for advertising, not sold and not used to train AI models. Clear Mail's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Microsoft user data</h2>
+  <p>When you sign in with Microsoft, Clear Mail asks for access to your mailbox (IMAP and SMTP), calendars, contacts, tasks and mailbox settings, used only to show and manage them in the app on your device. Nothing is sent to anyone else.</p>
+
+  <h2>Your choices</h2>
+  <p>Remove an account in <b>Settings › Accounts</b>; this deletes its data from your device. Revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Google) or <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> (Microsoft).</p>
+
+  <h2>Contact</h2>
+  <p>clear-apps-support@googlegroups.com</p>
+
+  <footer><a href="index.html">Clear Mail</a> · <a href="terms.html">Terms</a></footer>
+</main>
+</body>
+</html>
