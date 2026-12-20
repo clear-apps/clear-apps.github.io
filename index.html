@@ -31,7 +31,19 @@
   </ul>
 
   <h2>Your data</h2>
-  <p>Clear Mail talks only to your own mail provider. Your mail, contacts and calendars stay on your device, encrypted. The project has no servers and collects nothing. Read the <a href="privacy.html">privacy policy</a>.</p>
+  <p>Clear Mail talks only to your own mail provider. Your mail, contacts and calendars stay on your device, encrypted. The project has no servers and collects nothing: no accounts, analytics, crash reports or ads. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Security</h2>
+  <ul>
+    <li><b>Encrypted on your device.</b> The local database (messages, contacts, calendars, search index) is encrypted with AES-256 (SQLCipher 4 format), and every stored message file with AES-256-GCM. The key is random, made on your device and kept in the system's secure storage.</li>
+    <li><b>Passwords never in files.</b> Passwords and sign-in tokens live in Windows Credential Manager, the macOS / iOS Keychain, the Android Keystore or the Linux Secret Service.</li>
+    <li><b>Sign-in without giving us your password.</b> Gmail and Microsoft accounts sign in on Google's or Microsoft's own page (OAuth 2.0 with PKCE); Clear Mail never sees that password.</li>
+    <li><b>Encrypted connections, checked.</b> TLS with full certificate checks; STARTTLS is required, never silently skipped, and there is no "accept any certificate" switch. An unencrypted connection is used only if you choose it yourself for a server that has no encryption.</li>
+    <li><b>Safe reading.</b> HTML mail is cleaned of scripts and active content and shown in an isolated view; remote images and tracking pixels stay blocked until you allow them.</li>
+    <li><b>End-to-end encryption when you want it:</b> S/MIME and OpenPGP signing and encryption, with certificate revocation checks. Without them, mail is protected in transit and on your device, but your mail provider can read it, as with any mail app.</li>
+    <li><b>Signed updates.</b> Desktop updates are signed and checked before they are installed.</li>
+    <li><b>Open and checkable.</b> All the code is public. Dependencies are checked against known-vulnerability databases. Report problems privately through the <a href="https://github.com/clear-apps/clear-mail/security">security page</a>.</li>
+  </ul>
 
   <footer>
     <p>Clear Mail is free software under the Mozilla Public License 2.0. <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · Contact: clear-apps-support@googlegroups.com</p>
